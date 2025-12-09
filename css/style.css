@@ -1,0 +1,19 @@
+html, body{
+    height: 100%;
+}
+
+.hero1{
+    height: 100%;
+    background-image: url("https://upload.wikimedia.org/wikipedia/en/6/6a/Lucy_Bedroque_-_Unmusique.jpg");
+}
+
+.hero2{
+    height: 100%;
+background: #39E9A7;
+background: linear-gradient(315deg, #39E9A7, #4AB43C);
+}
+
+.hero3{
+    height: 100%;
+    background-image: linear-gradient(315deg, #39E9A7, #4AB43C, transparent), url("https://upload.wikimedia.org/wikipedia/en/6/6a/Lucy_Bedroque_-_Unmusique.jpg");
+}
